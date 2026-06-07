@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakhar Tripathi | Software Developer & ML Explorer</title>
+    <meta name="description" content="Portfolio of Prakhar Tripathi - B.Tech CS Engineering Student, Software Developer, and Machine Learning Explorer. Check out my projects, skills, and certifications.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-blur blur-1"></div>
+    <div class="bg-blur blur-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="text-gradient">Prakhar</span>.dev
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="subtitle">Welcome to my space</span>
+                    <h1 class="hero-title">Hi, I'm <span class="text-gradient">Prakhar Tripathi</span></h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typewriter-text" data-words='["B.Tech CS Student", "Software Developer", "Machine Learning Explorer", "Full-Stack Developer"]'></span>
+                        <span class="cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Passionate about solving real-world problems through clean code, robust software engineering, and intelligent machine learning systems. Currently in my 4th year of B.Tech Computer Science Engineering.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Get In Touch <i class="fas fa-arrow-right"></i></a>
+                        <a href="#projects" class="btn btn-secondary">View Work</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:prakhartripathi@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-avatar">
+                    <div class="avatar-frame">
+                        <img src="assets/avatar.png" alt="Prakhar Tripathi Portrait" class="avatar-image">
+                        <div class="avatar-glow"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Me"><i class="fas fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Background</span>
+                    <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info card glass">
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am a motivated Computer Science Engineering student with a solid foundation in programming, artificial intelligence, machine learning, data structures, and web development. Known for a curious mindset and a relentless drive to build impactful, intelligent solutions that solve complex real-world challenges.
+                        </p>
+                        <p>
+                            I enjoy bridging the gap between data-driven algorithms and full-stack software development. Whether it's training machine learning models or designing interactive web experiences, I strive for high performance, clean structures, and rich user interfaces.
+                        </p>
+                        <div class="info-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Location:</span>
+                                <span class="meta-value">Uttar Pradesh, India</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Interests:</span>
+                                <span class="meta-value">AI/ML, Full-Stack Web Dev, DSA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-education card glass">
+                        <h3>Education</h3>
+                        <div class="education-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">2023 - 2027 (Expected)</span>
+                                <h4>B.Tech in Computer Science Engineering</h4>
+                                <p class="institution">Shri Ramswaroop Memorial College of Engineering and Management</p>
+                                <p class="desc">Gaining deep technical expertise in computing principles, software engineering, databases, and advanced algorithms. Currently in my 4th year.</p>
+                            </div>
+                        </div>
+
+                        <h3 class="mt-4">Area of Experience</h3>
+                        <div class="experience-list">
+                            <div class="exp-item">
+                                <i class="fas fa-mobile-alt exp-icon"></i>
+                                <div>
+                                    <h4>Mobile App Development</h4>
+                                    <p>Experience in designing responsive layouts and mobile applications.</p>
+                                </div>
+                            </div>
+                            <div class="exp-item">
+                                <i class="fas fa-laptop-code exp-icon"></i>
+                                <div>
+                                    <h4>Full-Stack Development</h4>
+                                    <p>Building client-server architectures with database management systems.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Capabilities</span>
+                    <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skills-category-card card glass">
+                        <div class="category-header">
+                            <i class="fas fa-code category-icon"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Python</span><span class="skill-badge bg-gradient-blue">Advanced</span></li>
+                            <li><span class="skill-name">C++</span><span class="skill-badge bg-gradient-blue">Advanced</span></li>
+                            <li><span class="skill-name">Java</span><span class="skill-badge bg-gradient-blue">Intermediate</span></li>
+                            <li><span class="skill-name">JavaScript</span><span class="skill-badge bg-gradient-blue">Intermediate</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Web & Databases -->
+                    <div class="skills-category-card card glass">
+                        <div class="category-header">
+                            <i class="fas fa-layer-group category-icon"></i>
+                            <h3>Web & Databases</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">React.js</span><span class="skill-badge bg-gradient-purple">Intermediate</span></li>
+                            <li><span class="skill-name">Node.js</span><span class="skill-badge bg-gradient-purple">Intermediate</span></li>
+                            <li><span class="skill-name">HTML & CSS</span><span class="skill-badge bg-gradient-purple">Advanced</span></li>
+                            <li><span class="skill-name">MySQL</span><span class="skill-badge bg-gradient-purple">Intermediate</span></li>
+                            <li><span class="skill-name">DBMS</span><span class="skill-badge bg-gradient-purple">Core</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- AI, ML & Core -->
+                    <div class="skills-category-card card glass">
+                        <div class="category-header">
+                            <i class="fas fa-brain category-icon"></i>
+                            <h3>AI / ML & Core</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Machine Learning</span><span class="skill-badge bg-gradient-cyan">Advanced</span></li>
+                            <li><span class="skill-name">Deep Learning</span><span class="skill-badge bg-gradient-cyan">Intermediate</span></li>
+                            <li><span class="skill-name">DSA</span><span class="skill-badge bg-gradient-cyan">Strong Core</span></li>
+                            <li><span class="skill-name">OOPs Concepts</span><span class="skill-badge bg-gradient-cyan">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Platforms -->
+                    <div class="skills-category-card card glass">
+                        <div class="category-header">
+                            <i class="fas fa-tools category-icon"></i>
+                            <h3>Tools & Systems</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Git & GitHub</span><span class="skill-badge bg-gradient-orange">Advanced</span></li>
+                            <li><span class="skill-name">Linux Command Line</span><span class="skill-badge bg-gradient-orange">Intermediate</span></li>
+                            <li><span class="skill-name">Visual Studio Code</span><span class="skill-badge bg-gradient-orange">Fluent</span></li>
+                            <li><span class="skill-name">Jupyter Notebooks</span><span class="skill-badge bg-gradient-orange">Fluent</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Creations</span>
+                    <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card card glass">
+                        <div class="project-image-placeholder ml-bg">
+                            <i class="fas fa-seedling project-icon"></i>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Web</span>
+                            </div>
+                            <h3>AI-Based Crop Recommendation</h3>
+                            <p>
+                                An intelligent system designed to help farmers maximize yields by recommending optimal crops based on key parameters including soil mineral levels (N, P, K), pH, water availability, and live weather conditions.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View AI-Based Crop Recommendation project source on GitHub">
+                                    Codebase <i class="fab fa-github"></i>
+                                </a>
+                                <span class="project-status"><i class="fas fa-check-circle"></i> Completed</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card card glass">
+                        <div class="project-image-placeholder cv-bg">
+                            <i class="fas fa-eye project-icon"></i>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Computer Vision</span>
+                                <span class="tag">Deep Learning</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <h3>Sleeping Driver Detection</h3>
+                            <p>
+                                A safety system utilizing real-time computer vision and convolutional neural networks to monitor driver eye blink rates. It detects drowsiness triggers and sounds an alarm when fatigue levels exceed a threshold.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Sleeping Driver Detection System source on GitHub">
+                                    Codebase <i class="fab fa-github"></i>
+                                </a>
+                                <span class="project-status"><i class="fas fa-check-circle"></i> Completed</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card card glass">
+                        <div class="project-image-placeholder web-bg">
+                            <i class="fas fa-graduation-cap project-icon"></i>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">React.js</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                            <h3>Student Management Portal</h3>
+                            <p>
+                                A responsive full-stack web application designed for academic institutions to streamline attendance logs, student enrollment profiles, grades entry, and academic records reports in a secure dashboard.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Student Management Portal source on GitHub">
+                                    Codebase <i class="fab fa-github"></i>
+                                </a>
+                                <span class="project-status"><i class="fas fa-check-circle"></i> Completed</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications -->
+        <section id="achievements" class="achievements-section section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Milestones</span>
+                    <h2 class="section-title">Achievements & <span class="text-gradient">Certifications</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievements Card -->
+                    <div class="milestone-card card glass">
+                        <h3>Key Achievements</h3>
+                        <ul class="milestone-list">
+                            <li>
+                                <div class="milestone-icon"><i class="fas fa-trophy"></i></div>
+                                <div class="milestone-details">
+                                    <h4>Smart India Hackathon (SIH) Participant</h4>
+                                    <p>Collaborated in a fast-paced environment to build prototype solutions tackling national-level statements.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="milestone-icon"><i class="fab fa-github-alt"></i></div>
+                                <div class="milestone-details">
+                                    <h4>Active GitHub Contributor</h4>
+                                    <p>Publishing code regularly and participating in open source tools construction and documentation.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="milestone-icon"><i class="fas fa-laptop-code"></i></div>
+                                <div class="milestone-details">
+                                    <h4>Coding Challenge Solver</h4>
+                                    <p>Solved complex algorithmic problems regularly on leading programming platforms to strengthen DSA basics.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Certifications Card -->
+                    <div class="milestone-card card glass">
+                        <h3>Certifications</h3>
+                        <ul class="cert-list">
+                            <li>
+                                <i class="fas fa-certificate cert-badge-icon"></i>
+                                <div>
+                                    <h4>Python Programming Certification</h4>
+                                    <p>Verified skills in scripting, object-oriented concepts, and packages utilization.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-certificate cert-badge-icon"></i>
+                                <div>
+                                    <h4>Machine Learning Fundamentals</h4>
+                                    <p>Rigorous study of supervised, unsupervised learning models, regression, and classification metrics.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-certificate cert-badge-icon"></i>
+                                <div>
+                                    <h4>Data Structures & Algorithms</h4>
+                                    <p>Comprehensive training on space-time complexities, trees, graphs, sorting, and dynamic programming.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-certificate cert-badge-icon"></i>
+                                <div>
+                                    <h4>Web Development Certification</h4>
+                                    <p>Hands-on projects using modern full-stack web stacks and API services.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="text-gradient">Me</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel card glass">
+                        <h3>Let's Collaborate!</h3>
+                        <p>I'm currently seeking internship opportunities, freelance software projects, and research collaborations in AI/ML or web engineering. Reach out via email or phone!</p>
+                        
+                        <div class="contact-channels">
+                            <div class="channel-card">
+                                <i class="fas fa-envelope channel-icon"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:prakhartripathi@email.com" class="channel-link" id="email-link">prakhartripathi@email.com</a>
+                                    <button class="copy-btn" id="copy-email-btn" aria-label="Copy email to clipboard">
+                                        <i class="far fa-copy"></i> Copy
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="channel-card">
+                                <i class="fas fa-phone-alt channel-icon"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <span class="channel-link">+91-XXXXXXXXXX</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel card glass">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" name="subject" required placeholder="Project Collaboration">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                            <div class="form-feedback" id="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Prakhar Tripathi. All Rights Reserved.</p>
+            <p>Designed with <i class="fas fa-heart text-danger"></i> &amp; custom CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Local Git Portable executable
+.git-portable/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Dependencies (if any)
+node_modules/
